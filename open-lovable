@@ -1,0 +1,13 @@
+echo "# open-lovable" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/laoye1023/open-lovable.git
+git push -u origin mainecho "# open-lovable" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/laoye1023/open-lovable.git
+git push -u origin mainecho "# open-lovable" >> README.mdgit initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/laoye1023/open-lovable.gitgit push -u origin main
